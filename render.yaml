@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: n8n-docker
+    env: docker
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: N8N_EDITOR_BASE_URL
+        value: https://n8n-c5o4.onrender.com/
+      - key: N8N_HOST
+        value: 0.0.0.0
+      - key: N8N_PORT
+        value: 5678
+      - key: N8N_PROTOCOL
+        value: https
+      - key: N8N_USER_FOLDER
+        value: /mnt/mydisk/n8nData/.n8n
+      - key: WEBHOOK_TUNNEL_URL
+        value: https://n8n-c5o4.onrender.com/
+      - key: WEBHOOK_URL
+        value: https://n8n-c5o4.onrender.com/
